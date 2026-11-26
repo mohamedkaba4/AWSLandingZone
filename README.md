@@ -10,9 +10,9 @@ Real-world use cases:
 ## Platform and Workload Architecture
 AWS multi-account landing zone designed to provide secure, scalable, and governed cloud environments using Infrastructure as Code.
 
-It has a shared platform layer for management groups, policies, monitoring, security, and hub networking, plus a separate production workload repo for the prod spoke VPC, subnet, subnets, and hub-spoke peering. (Deployed with 
+It has a shared platform layer for management groups, policies, monitoring, security, and hub networking, plus a separate production workload repo for the prod spoke VPC, subnet, subnets, and hub-spoke peering. 
 
-Terraform state is centrally stored in Azure Storage, with separate state files for the platform and workload environments. 
+Terraform state is centrally stored in S3 with replication storage in Azure Storage. There are separate state files for the platform and workload environments. 
 
 ## Scope
 
